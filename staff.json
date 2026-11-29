@@ -1,0 +1,61 @@
+{
+  "_note": "SAMPLE staff - replace names and WhatsApp numbers with the real 14 employees",
+  "staff": [
+    {
+      "name": "Ali",
+      "phone": "+97366000101"
+    },
+    {
+      "name": "Hassan",
+      "phone": "+97366000102"
+    },
+    {
+      "name": "Yusuf",
+      "phone": "+97366000103"
+    },
+    {
+      "name": "Imran",
+      "phone": "+97366000104"
+    },
+    {
+      "name": "Rahim",
+      "phone": "+97366000105"
+    },
+    {
+      "name": "Sajid",
+      "phone": "+97366000106"
+    },
+    {
+      "name": "Nabeel",
+      "phone": "+97366000107"
+    },
+    {
+      "name": "Faisal",
+      "phone": "+97366000108"
+    },
+    {
+      "name": "Arun",
+      "phone": "+97366000109"
+    },
+    {
+      "name": "Ravi",
+      "phone": "+97366000110"
+    },
+    {
+      "name": "Sunil",
+      "phone": "+97366000111"
+    },
+    {
+      "name": "Kamal",
+      "phone": "+97366000112"
+    },
+    {
+      "name": "Salim",
+      "phone": "+97366000113"
+    },
+    {
+      "name": "Dinesh",
+      "phone": "+97366000114"
+    }
+  ]
+}
